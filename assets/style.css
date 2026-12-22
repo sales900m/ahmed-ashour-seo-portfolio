@@ -335,3 +335,31 @@ footer{border-top:1px solid #ffffff10;padding:34px 0;margin-top:60px;color:var(-
 .lessons{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 @media(max-width:980px){.kpi-strip{grid-template-columns:repeat(2,1fr)}.principles,.units{grid-template-columns:1fr 1fr}.roles,.lessons{grid-template-columns:1fr}}
 @media(max-width:620px){.principles,.units{grid-template-columns:1fr}.layer b{min-width:0}}
+
+.hero-band{position:relative;border-radius:24px;overflow:hidden;margin:26px 0 8px;border:1px solid var(--line)}
+.hero-band img{width:100%;height:340px;object-fit:cover;display:block}
+.hero-band .hb-chip{position:absolute;inset-inline-start:22px;bottom:20px;display:flex;align-items:center;gap:13px;background:#04120cd9;backdrop-filter:blur(8px);border:1px solid #ffffff2a;border-radius:18px;padding:13px 20px;color:#fff}
+.hero-band .hb-chip b{font-size:19px;display:block;line-height:1.4}
+.hero-band .hb-chip small{color:#bfe9d4;font-size:12.5px}
+.id-board{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px}
+.id-cell{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.id-cell h3{font-size:16px;margin-bottom:14px;color:var(--mut)}
+.id-logos{display:flex;gap:14px}
+.id-logo{flex:1;border-radius:16px;padding:20px 12px;text-align:center}
+.id-logo.dark{background:#07130e;border:1px solid var(--line)}
+.id-logo.light{background:#f4f7f4}
+.id-logo b{display:block;margin-top:9px;font-size:15px}
+.id-logo.dark b{color:#fff}.id-logo.light b{color:#0a1f16}
+.swatches{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.swatch{border-radius:14px;padding:14px;min-height:74px;display:flex;flex-direction:column;justify-content:flex-end}
+.swatch b{font-size:13px}.swatch small{font-family:Inter,sans-serif;font-size:11.5px;opacity:.85}
+.id-type p{color:var(--mut);font-size:14.5px;margin:7px 0}
+.related{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.related a{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;transition:.25s}
+.related a:hover{border-color:var(--acc);transform:translateY(-3px)}
+.related b{font-size:17.5px;display:block;margin:9px 0 5px}
+.related span{color:var(--mut);font-size:13.5px}
+.card-id{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+.card-id .dots{margin-inline-start:auto;display:flex;gap:5px}
+.card-id .dots i{width:13px;height:13px;border-radius:50%;display:block;border:1px solid #ffffff30}
+@media(max-width:980px){.id-board,.related{grid-template-columns:1fr}.hero-band img{height:230px}}
