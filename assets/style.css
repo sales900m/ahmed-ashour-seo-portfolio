@@ -363,3 +363,12 @@ footer{border-top:1px solid #ffffff10;padding:34px 0;margin-top:60px;color:var(-
 .card-id .dots{margin-inline-start:auto;display:flex;gap:5px}
 .card-id .dots i{width:13px;height:13px;border-radius:50%;display:block;border:1px solid #ffffff30}
 @media(max-width:980px){.id-board,.related{grid-template-columns:1fr}.hero-band img{height:230px}}
+
+.card-hero{width:100%;height:170px;object-fit:cover;border-radius:16px;margin-bottom:15px;display:block}
+.h1-kw{display:block;font-size:.42em;letter-spacing:.02em;color:var(--acc);font-weight:700;margin-bottom:8px}
+.faq-list{display:grid;gap:13px;max-width:860px}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px}
+.faq p{color:var(--mut);margin-top:11px}
+.src-note{color:var(--mut);margin-top:20px;font-size:14px}
+.src-note a{color:var(--acc);text-decoration:underline}
