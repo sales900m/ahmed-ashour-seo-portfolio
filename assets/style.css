@@ -372,3 +372,5 @@ footer{border-top:1px solid #ffffff10;padding:34px 0;margin-top:60px;color:var(-
 .faq p{color:var(--mut);margin-top:11px}
 .src-note{color:var(--mut);margin-top:20px;font-size:14px}
 .src-note a{color:var(--acc);text-decoration:underline}
+
+.basis-note{background:#ffffff08;border:1px solid var(--line);border-radius:14px;padding:14px 18px;color:var(--mut);font-size:14px;margin:16px 0}
