@@ -488,3 +488,188 @@ footer a{color:#fff}
 .site-shot.rows .ss-item b{flex:1}
 .site-shot.rows .ss-item em{margin-inline-start:auto;white-space:nowrap}
 .proj .shot,.mini-shot,.sf-body,.ui{background:#fff!important}
+
+.ds{border:1px solid #cfdaea;border-radius:16px;overflow:hidden;box-shadow:0 14px 38px #0b1f4a16;margin-bottom:15px;text-align:start;background:#fff}
+.ds.large{margin:26px 0 8px;border-radius:20px}
+.ds .ss-bar{display:flex;align-items:center;gap:6px;background:#eef2f7;padding:8px 12px;border-bottom:1px solid #dbe3ee}
+.ds .ss-bar i{width:10px;height:10px;border-radius:50%;background:#f28b82;display:block}
+.ds .ss-bar i:nth-child(2){background:#fdd663}.ds .ss-bar i:nth-child(3){background:#81c995}
+.ds .ss-url{margin-inline-start:10px;background:#fff;border:1px solid #dbe3ee;border-radius:99px;padding:2px 14px;font-size:11.5px;color:#5b6b82}
+.ds .ss-gsc{display:flex;align-items:center;gap:14px;border-top:1px solid #eef2f7;background:#f8fafd;padding:9px 14px}
+.ds .ss-gsc svg{flex:1;height:32px}
+.ds .ss-glogo{font-size:12px;color:#5b6b82;font-family:Inter,sans-serif;white-space:nowrap}
+.ds .ss-growth{font-size:12px;color:#5b6b82;white-space:nowrap}.ds .ss-growth b{color:#188038;font-size:14px}
+/* 1 fashion editorial */
+.ds-fashion{background:#faf6ef;font-family:Amiri,serif;color:#2b2118}
+.ds-fashion .f-top{text-align:center;padding:16px 14px 8px}
+.ds-fashion .f-logo{font-size:24px;letter-spacing:.35em;font-weight:700}
+.ds-fashion .f-nav{display:flex;justify-content:center;gap:26px;font-size:13px;color:#8a7358;border-block:1px solid #e3d5bd;padding:7px;margin-top:10px}
+.ds-fashion .f-hero{display:flex;align-items:center;gap:18px;padding:18px 26px}
+.ds-fashion .f-hero h4{font-size:27px;line-height:1.5;font-weight:700}
+.ds-fashion .f-hero p{color:#8a7358;font-size:14px}
+.ds-fashion .f-arch{flex:none;width:104px;height:132px;border-radius:60px 60px 8px 8px;background:linear-gradient(170deg,#14532d,#0b3d24);display:grid;place-items:center}
+.ds-fashion .f-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding:6px 26px 20px}
+.ds-fashion .f-item{border-top:1px solid #d9c8a6;padding-top:9px}
+.ds-fashion .f-item b{font-size:14px;display:block}.ds-fashion .f-item span{color:#8a7358;font-size:12px;display:block}
+.ds-fashion .f-item em{font-style:normal;color:#14532d;font-weight:700}
+/* 2 furniture warm */
+.ds-furniture{background:#f3ece2;font-family:Cairo,sans-serif;color:#3d2c1e}
+.ds-furniture .fu-wrap{display:flex}
+.ds-furniture .fu-side{width:118px;flex:none;background:#e9dcc8;padding:16px 13px;display:flex;flex-direction:column;gap:10px;font-size:12.5px}
+.ds-furniture .fu-side b{font-size:15px}.ds-furniture .fu-side span{background:#fff8;border-radius:99px;padding:4px 11px}
+.ds-furniture .fu-main{flex:1;padding:17px}
+.ds-furniture .fu-hero{background:#8a5a33;color:#fff;border-radius:22px;padding:17px 20px}
+.ds-furniture .fu-hero h4{font-size:20px}.ds-furniture .fu-hero p{opacity:.88;font-size:13px}
+.ds-furniture .fu-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin-top:12px}
+.ds-furniture .fu-item{background:#fff;border-radius:18px;padding:12px 15px;box-shadow:0 6px 18px #3d2c1e14}
+.ds-furniture .fu-item b{font-size:13.5px;display:block}.ds-furniture .fu-item span{color:#97795a;font-size:11.5px;display:block}
+.ds-furniture .fu-item em{font-style:normal;background:#f3ece2;border-radius:99px;padding:2px 10px;font-weight:800;color:#8a5a33;font-size:12.5px}
+/* 3 dates dark gold */
+.ds-dates{background:#1d1208;font-family:Amiri,serif;color:#f0dfba;border-color:#6b4e1e}
+.ds-dates .d-frame{margin:13px;border:1px solid #c9a24b;outline:1px solid #c9a24b55;outline-offset:5px;padding:17px 20px;text-align:center}
+.ds-dates .d-logo{font-size:23px;color:#e8c877}
+.ds-dates .d-sep{color:#c9a24b;letter-spacing:.6em;font-size:11px;margin:5px 0}
+.ds-dates h4{font-size:21px;color:#fff3d6}.ds-dates .d-sub{color:#cbb27f;font-size:13.5px}
+.ds-dates .d-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:15px;text-align:center}
+.ds-dates .d-item{border:1px solid #6b4e1e;padding:12px 8px;background:#2a1a0c}
+.ds-dates .d-item b{color:#f0dfba;font-size:13.5px;display:block}.ds-dates .d-item span{color:#a98d5c;font-size:11.5px;display:block}
+.ds-dates .d-item em{font-style:normal;color:#e8c877;font-weight:700}
+/* 4 clinic */
+.ds-clinic{font-family:Tajawal,sans-serif;color:#123a5c}
+.ds-clinic .c-util{background:#0e6ba8;color:#fff;display:flex;gap:20px;padding:6px 16px;font-size:12px}
+.ds-clinic .c-head{display:flex;align-items:center;gap:12px;padding:13px 18px}
+.ds-clinic .c-head b{font-size:18px}.ds-clinic .c-head nav{display:flex;gap:16px;color:#5b7a94;font-size:13px;margin-inline-start:8px}
+.ds-clinic .c-book{margin-inline-start:auto;background:#0e6ba8;color:#fff;border-radius:8px;padding:7px 17px;font-weight:700;font-size:13px}
+.ds-clinic .c-hero{background:linear-gradient(120deg,#e3f2fb,#f2f9ff);padding:18px;display:flex;gap:16px;align-items:center}
+.ds-clinic .c-hero h4{font-size:21px}.ds-clinic .c-hero p{color:#5b7a94;font-size:13.5px}
+.ds-clinic .c-form{flex:none;background:#fff;border-radius:14px;box-shadow:0 12px 30px #0e6ba826;padding:14px;width:190px}
+.ds-clinic .c-form b{font-size:13.5px;display:block;margin-bottom:8px}
+.ds-clinic .c-form span{display:block;border:1px solid #d7e6f2;border-radius:8px;padding:6px 10px;font-size:12px;color:#5b7a94;margin-bottom:7px}
+.ds-clinic .c-form em{font-style:normal;display:block;text-align:center;background:#12a150;color:#fff;border-radius:8px;padding:7px;font-weight:700;font-size:13px}
+.ds-clinic .c-depts{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;padding:15px 18px 18px}
+.ds-clinic .c-dept{border:1px solid #d7e6f2;border-radius:13px;padding:11px 13px}
+.ds-clinic .c-dept b{font-size:13.5px;display:block}.ds-clinic .c-dept span{color:#12a150;font-size:11.5px;display:block}
+.ds-clinic .c-dept em{font-style:normal;color:#0e6ba8;font-weight:800;font-size:12.5px}
+/* 5 law classic */
+.ds-law{background:#fbfaf7;font-family:Amiri,serif;color:#16233f}
+.ds-law .l-head{display:flex;justify-content:space-between;align-items:center;padding:15px 22px;border-bottom:3px double #b08d3e}
+.ds-law .l-head b{font-size:20px}.ds-law .l-head span{color:#8a6d2f;font-size:13px}
+.ds-law .l-hero{padding:18px 22px 6px;display:flex;gap:20px}
+.ds-law .l-hero h4{font-size:23px;line-height:1.6}
+.ds-law .l-quote{flex:none;width:190px;border-inline-start:3px solid #b08d3e;padding-inline-start:14px;color:#5c6577;font-size:14px;font-style:italic}
+.ds-law .l-list{display:grid;grid-template-columns:1fr 1fr;gap:4px 30px;padding:12px 22px 19px}
+.ds-law .l-row{display:flex;gap:12px;align-items:baseline;border-bottom:1px solid #e6e0cf;padding:8px 0}
+.ds-law .l-num{color:#b08d3e;font-weight:700}
+.ds-law .l-row b{font-size:14.5px}.ds-law .l-row span{color:#8a8fa0;font-size:12px;display:block}
+.ds-law .l-row em{font-style:normal;margin-inline-start:auto;color:#16233f;font-weight:700;font-size:13px;white-space:nowrap}
+/* 6 restaurant charcoal menu */
+.ds-restaurant{background:#171310;font-family:Cairo,sans-serif;color:#f3e9dc;border-color:#3a2e24}
+.ds-restaurant .r-head{display:flex;align-items:center;gap:12px;padding:15px 20px}
+.ds-restaurant .r-head b{font-size:19px}.ds-restaurant .r-flame{font-size:22px}
+.ds-restaurant .r-tabs{display:flex;gap:9px;padding:0 20px}
+.ds-restaurant .r-tabs span{border:1px solid #4a3a2c;border-radius:99px;padding:4px 15px;font-size:12.5px;color:#c9b299}
+.ds-restaurant .r-tabs span.on{background:#d9480f;border-color:#d9480f;color:#fff;font-weight:700}
+.ds-restaurant .r-menu{padding:14px 20px 18px;display:grid;grid-template-columns:1fr 1fr;gap:5px 34px}
+.ds-restaurant .r-row{display:flex;align-items:baseline;gap:8px;padding:7px 0}
+.ds-restaurant .r-row b{font-size:14px;white-space:nowrap}
+.ds-restaurant .r-dots{flex:1;border-bottom:2px dotted #5c4632;transform:translateY(-3px)}
+.ds-restaurant .r-row em{font-style:normal;color:#ffb020;font-weight:800;white-space:nowrap}
+.ds-restaurant .r-row small{display:block;color:#a68d70;font-size:11.5px}
+/* 7 saas dashboard */
+.ds-saas{font-family:Almarai,sans-serif;color:#1e1b4b}
+.ds-saas .s-wrap{display:flex;min-height:230px}
+.ds-saas .s-side{width:132px;flex:none;background:#1e1b4b;color:#c7d2fe;padding:16px 13px;display:flex;flex-direction:column;gap:10px;font-size:12.5px}
+.ds-saas .s-side b{color:#fff;font-size:15px;margin-bottom:5px}
+.ds-saas .s-side span{padding:6px 11px;border-radius:9px}.ds-saas .s-side span.on{background:#6d28d9;color:#fff;font-weight:700}
+.ds-saas .s-main{flex:1;padding:15px 17px;background:#f7f7fc}
+.ds-saas .s-top{display:flex;gap:11px;align-items:center}
+.ds-saas .s-search{flex:1;background:#fff;border:1px solid #e0e0f0;border-radius:99px;padding:6px 15px;color:#8b8bb3;font-size:12px}
+.ds-saas .s-kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:13px 0}
+.ds-saas .s-kpi{background:#fff;border-radius:13px;padding:11px 13px;box-shadow:0 4px 14px #1e1b4b0d}
+.ds-saas .s-kpi span{color:#8b8bb3;font-size:11px;display:block}.ds-saas .s-kpi b{font-size:16px}
+.ds-saas .s-kpi em{font-style:normal;color:#16a34a;font-size:11.5px;font-weight:700}
+.ds-saas table{width:100%;border-collapse:collapse;background:#fff;border-radius:13px;overflow:hidden;font-size:12.5px}
+.ds-saas td,.ds-saas th{padding:8px 13px;text-align:start;border-bottom:1px solid #eeeef6}
+.ds-saas th{color:#8b8bb3;font-weight:600;background:#fff}
+.ds-saas .paid{color:#16a34a;font-weight:700}
+/* 8 academy playful */
+.ds-academy{background:#f5f0ff;font-family:Rubik,Tajawal,sans-serif;color:#2e1065}
+.ds-academy .a-head{display:flex;align-items:center;gap:11px;padding:14px 19px}
+.ds-academy .a-head b{font-size:18px}
+.ds-academy .a-head nav{display:flex;gap:15px;color:#7c6aa8;font-size:13px}
+.ds-academy .a-hero{margin:2px 19px;background:linear-gradient(120deg,#7c3aed,#db2777);color:#fff;border-radius:24px;padding:19px 22px}
+.ds-academy .a-hero h4{font-size:21px}.ds-academy .a-hero p{opacity:.9;font-size:13.5px}
+.ds-academy .a-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:15px 19px 19px}
+.ds-academy .a-card{background:#fff;border-radius:19px;padding:13px;box-shadow:0 8px 22px #7c3aed14}
+.ds-academy .a-badge{display:inline-block;background:#ede9fe;color:#6d28d9;border-radius:99px;padding:2px 10px;font-size:11px;font-weight:700}
+.ds-academy .a-card b{font-size:13.5px;display:block;margin:7px 0 3px;line-height:1.5}
+.ds-academy .a-card span{color:#7c6aa8;font-size:11.5px;display:block}
+.ds-academy .a-prog{height:6px;background:#ede9fe;border-radius:99px;margin:9px 0 7px;overflow:hidden}
+.ds-academy .a-prog i{display:block;height:100%;background:linear-gradient(90deg,#7c3aed,#db2777);border-radius:99px}
+.ds-academy .a-card em{font-style:normal;font-weight:800;color:#6d28d9}
+/* 9 travel search */
+.ds-travel{font-family:Cairo,sans-serif;color:#083344}
+.ds-travel .t-hero{background:linear-gradient(160deg,#0284c7,#22d3ee 70%,#a5f3fc);color:#fff;padding:19px 21px 34px}
+.ds-travel .t-head{display:flex;align-items:center;gap:11px}
+.ds-travel .t-head b{font-size:18px}.ds-travel .t-head nav{display:flex;gap:16px;font-size:13px;opacity:.94}
+.ds-travel .t-hero h4{font-size:23px;margin-top:13px}
+.ds-travel .t-search{background:#fff;border-radius:16px;box-shadow:0 16px 36px #0833442b;margin:-24px 19px 0;padding:13px;position:relative}
+.ds-travel .t-tabs{display:flex;gap:8px;margin-bottom:10px}
+.ds-travel .t-tabs span{border-radius:99px;padding:4px 15px;font-size:12.5px;background:#e0f2fe;color:#0369a1}
+.ds-travel .t-tabs span.on{background:#0284c7;color:#fff;font-weight:700}
+.ds-travel .t-fields{display:flex;gap:9px}
+.ds-travel .t-fields span{flex:1;border:1px solid #d7e6ef;border-radius:11px;padding:8px 12px;font-size:12px;color:#5b7a8c}
+.ds-travel .t-fields em{font-style:normal;background:#f97316;color:#fff;border-radius:11px;padding:8px 19px;font-weight:800}
+.ds-travel .t-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;padding:14px 19px 18px}
+.ds-travel .t-card{border-radius:15px;padding:13px;color:#fff;min-height:86px;display:flex;flex-direction:column;justify-content:flex-end}
+.ds-travel .t-card b{font-size:13.5px}.ds-travel .t-card span{font-size:11px;opacity:.92}.ds-travel .t-card em{font-style:normal;font-weight:800}
+/* 10 realestate map split */
+.ds-realestate{font-family:Tajawal,sans-serif;color:#1c2b26}
+.ds-realestate .e-filters{display:flex;gap:9px;padding:13px 17px;border-bottom:1px solid #e3eae6;align-items:center}
+.ds-realestate .e-filters b{font-size:16px}
+.ds-realestate .e-filters span{border:1px solid #cfddd5;border-radius:99px;padding:4px 14px;font-size:12.5px;color:#5c7268}
+.ds-realestate .e-filters span.on{background:#0f766e;color:#fff;border-color:#0f766e;font-weight:700}
+.ds-realestate .e-wrap{display:flex}
+.ds-realestate .e-map{flex:1;background:linear-gradient(150deg,#e6f2ec,#dbeafe);position:relative;min-height:196px}
+.ds-realestate .e-map .road{position:absolute;background:#fff;opacity:.85}
+.ds-realestate .e-pin{position:absolute;background:#0f766e;color:#fff;border-radius:99px;padding:3px 11px;font-size:11.5px;font-weight:800;box-shadow:0 6px 16px #0f766e45}
+.ds-realestate .e-list{width:47%;flex:none;padding:13px;display:flex;flex-direction:column;gap:10px}
+.ds-realestate .e-row{border:1px solid #e3eae6;border-radius:14px;padding:10px 14px;display:flex;align-items:center;gap:11px}
+.ds-realestate .e-row b{font-size:13.5px;display:block}.ds-realestate .e-row span{color:#5c7268;font-size:11.5px;display:block}
+.ds-realestate .e-row em{font-style:normal;margin-inline-start:auto;color:#0f766e;font-weight:800;white-space:nowrap}
+/* 11 finance calculator */
+.ds-finance{font-family:Almarai,sans-serif;color:#292524}
+.ds-finance .fi-head{display:flex;align-items:center;gap:11px;padding:14px 19px;border-bottom:1px solid #f0e7db}
+.ds-finance .fi-head b{font-size:18px}.ds-finance .fi-head nav{display:flex;gap:15px;color:#8a7a63;font-size:13px}
+.ds-finance .fi-wrap{display:flex;gap:16px;padding:17px 19px 19px}
+.ds-finance .fi-calc{flex:1.15;background:#fffbeb;border:1px solid #fde68a;border-radius:19px;padding:16px 18px}
+.ds-finance .fi-calc h4{font-size:17px;margin-bottom:11px}
+.ds-finance .fi-field{margin-bottom:12px}
+.ds-finance .fi-field span{display:flex;justify-content:space-between;font-size:12.5px;color:#8a7a63;margin-bottom:5px}
+.ds-finance .fi-field span b{color:#292524}
+.ds-finance .fi-slider{height:7px;background:#fde68a;border-radius:99px;position:relative}
+.ds-finance .fi-slider i{position:absolute;inset-inline-start:0;top:0;height:100%;background:#d97706;border-radius:99px}
+.ds-finance .fi-result{display:flex;justify-content:space-between;align-items:center;background:#292524;color:#fff;border-radius:13px;padding:11px 16px}
+.ds-finance .fi-result b{font-size:19px;color:#fbbf24}
+.ds-finance .fi-rates{flex:1}
+.ds-finance .fi-rates table{width:100%;border-collapse:collapse;font-size:13px}
+.ds-finance .fi-rates td{padding:9px 6px;border-bottom:1px solid #f0e7db}
+.ds-finance .fi-rates td:last-child{text-align:end;font-weight:800;color:#b45309;white-space:nowrap}
+/* 12 auto showroom */
+.ds-auto{background:#0c0d10;font-family:Cairo,sans-serif;color:#f4f4f5;border-color:#26272c}
+.ds-auto .au-head{display:flex;align-items:center;gap:12px;padding:14px 19px}
+.ds-auto .au-head b{font-size:18px;letter-spacing:.04em}
+.ds-auto .au-head nav{display:flex;gap:16px;color:#a1a1aa;font-size:13px}
+.ds-auto .au-cta{margin-inline-start:auto;background:#dc2626;color:#fff;border-radius:9px;padding:7px 17px;font-weight:800;font-size:13px}
+.ds-auto .au-hero{padding:8px 19px 2px;text-align:center}
+.ds-auto .au-hero h4{font-size:22px}.ds-auto .au-hero p{color:#a1a1aa;font-size:13px}
+.ds-auto .au-car{display:block;margin:4px auto 0;max-width:430px;width:88%}
+.ds-auto .au-specs{display:flex;justify-content:center;gap:9px;padding:9px 19px 4px;flex-wrap:wrap}
+.ds-auto .au-specs span{border:1px solid #33343b;border-radius:99px;padding:3px 14px;font-size:12px;color:#d4d4d8}
+.ds-auto .au-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:11px;padding:13px 19px 18px}
+.ds-auto .au-card{background:#15171c;border:1px solid #26272c;border-radius:15px;padding:12px 14px}
+.ds-auto .au-card b{font-size:13.5px;display:block}.ds-auto .au-card span{color:#a1a1aa;font-size:11.5px;display:block}
+.ds-auto .au-card em{font-style:normal;color:#f87171;font-weight:800}
+@media(max-width:760px){.ds-fashion .f-grid,.ds-dates .d-grid,.ds-clinic .c-depts,.ds-academy .a-grid,.ds-travel .t-grid,.ds-auto .au-grid{grid-template-columns:1fr 1fr}
+.ds-furniture .fu-side,.ds-saas .s-side{display:none}.ds-realestate .e-map{display:none}.ds-realestate .e-list{width:100%}
+.ds-finance .fi-wrap,.ds-clinic .c-hero{flex-direction:column}.ds-restaurant .r-menu,.ds-law .l-list{grid-template-columns:1fr}}
