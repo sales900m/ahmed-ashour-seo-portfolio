@@ -693,3 +693,16 @@ footer a{color:#fff}
 .ds .f-item span,.ds .d-item span,.ds .c-dept span,.ds .a-card span,.ds .t-card span,.ds .au-card span{font-size:12.5px}
 .ds-saas .s-kpi b{white-space:nowrap;font-size:15px}
 .ds-travel .t-fields span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* v23 edge-cut / contrast */
+.proj-body p b{color:#0b57d0!important}
+.ds:not(.large) .c-head nav,.ds:not(.large) .au-head nav,.ds:not(.large) .a-head nav,.ds:not(.large) .t-head nav,.ds:not(.large) .fi-head nav{display:none}
+.ds-law .l-row{overflow:visible;padding-inline-end:6px}
+.ds-law .l-row em{font-family:Tajawal,sans-serif;padding-inline-start:4px}
+.ds-realestate .e-pin{white-space:nowrap}
+.ds-realestate .e-row b{white-space:nowrap}
+.ds:not(.large) .fi-wrap{flex-direction:column}
+.ds-finance .fi-result span,.ds-finance .fi-result b{white-space:nowrap}
+.ds-saas table{font-size:11.5px}
+.ds-saas td,.ds-saas th{padding:7px 9px;white-space:nowrap}
+.ds .c-head,.ds .au-head{flex-wrap:wrap}
