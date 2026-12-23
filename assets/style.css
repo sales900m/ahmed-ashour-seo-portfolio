@@ -481,3 +481,10 @@ footer a{color:#fff}
 .site-shot.rows .ss-item b,.site-shot.rows .ss-item span,.site-shot.rows .ss-item em{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
 .site-shot.rows .ss-thumb{width:40px;height:40px}
 .shotframe .ui,.shotframe .sf-body{background:#fff!important;color:#0b1f4a!important}
+
+/* rows single column + light shot body */
+.site-shot.rows .ss-grid{grid-template-columns:1fr}
+.site-shot.rows .ss-item{gap:12px;padding:9px 12px}
+.site-shot.rows .ss-item b{flex:1}
+.site-shot.rows .ss-item em{margin-inline-start:auto;white-space:nowrap}
+.proj .shot,.mini-shot,.sf-body,.ui{background:#fff!important}
