@@ -451,3 +451,23 @@ footer a{color:#fff}
 .ss-gsc svg{height:36px}
 .ss-nav b,.ss-cta{white-space:nowrap}
 .ss-nav nav span{white-space:nowrap}
+
+.ss-thumb{display:grid;place-items:center}
+.ss-body{display:flex}.ss-body .ss-grid{flex:1}
+.ss-side{width:128px;flex:none;background:#f8fafd;border-inline-end:1px solid #e3eaf3;padding:14px;display:flex;flex-direction:column;gap:9px;font-size:12px;color:#5b6b82}
+.ss-side b{color:#0b1f4a;font-size:13px}
+.ss-side span{padding:5px 10px;border-radius:8px}
+.ss-side span.on{background:#1a73e814;color:#0b57d0;font-weight:700}
+.ss-map{width:150px;flex:none;position:relative;background:linear-gradient(160deg,#e8f0fe,#e6f4ea);border-inline-end:1px solid #e3eaf3;padding:14px;display:flex;flex-direction:column;justify-content:flex-end;gap:3px}
+.ss-map b{font-size:12.5px;color:#0b1f4a}.ss-map span{font-size:11px;color:#5b6b82}
+.ss-map .pin{position:absolute;font-size:17px}
+.ss-map .p1{top:16px;inset-inline-start:22px}.ss-map .p2{top:44px;inset-inline-start:74px}.ss-map .p3{top:26px;inset-inline-start:112px}
+.site-shot.rows .ss-grid{grid-template-columns:1fr 1fr}
+.site-shot.rows .ss-item{display:flex;align-items:center;gap:11px}
+.site-shot.rows .ss-thumb{width:52px;height:44px;flex:none;margin:0}
+.tree{background:#f8fafd!important;color:#334155!important;border:1px solid var(--line)}
+.tree *{color:#334155!important}
+.ui-dark,.gsc-chart{background:#fff!important;color:#0b1f4a!important}
+.kpi-strip .metric,.metric{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 6px 20px #0b1f4a0a}
+.metric b,.metric .num{color:#0b57d0}
+@media(max-width:700px){.ss-side,.ss-map{display:none}}
