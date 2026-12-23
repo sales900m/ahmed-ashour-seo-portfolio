@@ -434,3 +434,20 @@ footer a{color:#fff}
 .ss-growth{font-size:12px;color:#5b6b82;white-space:nowrap}
 .ss-growth b{color:#188038;font-size:14px}
 @media(max-width:700px){.ss-nav nav{display:none}.ss-grid{grid-template-columns:repeat(2,1fr)}}
+
+.profile-card,.stat,.proj,.testi,.metric,.bigchart,.featured,.layer,.client-quote,.svc,.doc-sec,.unit,.flow,.role,.risk,.phase{background:#fff!important;border-color:var(--line)!important}
+.profile-card h2,.testi b,.featured h2,.client-quote p{color:var(--txt)!important}
+.profile-card .bio,.testi p,.testi span,.featured p{color:var(--mut)!important}
+.avail{color:#188038!important}
+.avatar{border-color:#1a73e866;background:linear-gradient(160deg,#dbeafe,#eff6ff)}
+.finalcta{background:linear-gradient(135deg,#0b1f4a,#0b57d0)!important;border:none}
+.finalcta h2,.finalcta p{color:#fff!important}
+.kpi-strip .kpi{background:#fff!important;border:1px solid var(--line);box-shadow:0 6px 20px #0b1f4a0a}
+.kpi b{color:var(--txt)}.kpi span{color:var(--mut)}
+.ic{background:#1a73e812!important;border-color:#1a73e833!important}
+.dkpi{background:#f6f8fb!important;border-color:var(--line)!important}
+.num,.sd-num{background:linear-gradient(90deg,#1a73e8,#34a853);-webkit-background-clip:text;background-clip:text}
+.ss-gsc{padding:11px 14px}
+.ss-gsc svg{height:36px}
+.ss-nav b,.ss-cta{white-space:nowrap}
+.ss-nav nav span{white-space:nowrap}
