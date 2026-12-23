@@ -673,3 +673,23 @@ footer a{color:#fff}
 @media(max-width:760px){.ds-fashion .f-grid,.ds-dates .d-grid,.ds-clinic .c-depts,.ds-academy .a-grid,.ds-travel .t-grid,.ds-auto .au-grid{grid-template-columns:1fr 1fr}
 .ds-furniture .fu-side,.ds-saas .s-side{display:none}.ds-realestate .e-map{display:none}.ds-realestate .e-list{width:100%}
 .ds-finance .fi-wrap,.ds-clinic .c-hero{flex-direction:column}.ds-restaurant .r-menu,.ds-law .l-list{grid-template-columns:1fr}}
+
+/* v22 anti-clipping / contrast / reflow */
+.ds:not(.large) .f-grid,.ds:not(.large) .d-grid,.ds:not(.large) .c-depts,.ds:not(.large) .a-grid,.ds:not(.large) .t-grid,.ds:not(.large) .au-grid{grid-template-columns:1fr 1fr}
+.ds em{white-space:nowrap}
+.ds .au-cta,.ds .c-book{white-space:nowrap}
+.ds-furniture .fu-hero p{color:#ffe9d6;opacity:1}
+.ds-academy .a-hero p{color:#fff;opacity:1}
+.ds-restaurant .r-head span{color:#d8c3a8!important}
+.ds-law .l-row span{color:#5c6577}
+.ds-dates .d-item span{color:#d6bc85}
+.ds-fashion .f-item span{color:#6f5a40}
+.ds-law .l-list{grid-template-columns:1fr;padding-inline:26px}
+.ds-law .l-row{overflow:hidden}
+.ds-realestate .e-filters{flex-wrap:wrap}
+.ds-finance .fi-field span{font-size:12px;gap:8px}
+.ds-finance .fi-field span b{white-space:nowrap}
+.ds .f-item b,.ds .d-item b,.ds .c-dept b,.ds .a-card b,.ds .t-card b,.ds .au-card b{font-size:14.5px}
+.ds .f-item span,.ds .d-item span,.ds .c-dept span,.ds .a-card span,.ds .t-card span,.ds .au-card span{font-size:12.5px}
+.ds-saas .s-kpi b{white-space:nowrap;font-size:15px}
+.ds-travel .t-fields span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
