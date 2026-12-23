@@ -706,3 +706,17 @@ footer a{color:#fff}
 .ds-saas table{font-size:11.5px}
 .ds-saas td,.ds-saas th{padding:7px 9px;white-space:nowrap}
 .ds .c-head,.ds .au-head{flex-wrap:wrap}
+
+/* v24 accounting + realestate overflow */
+.ds-saas .s-main{min-width:0}
+.ds:not(.large) .s-kpis{grid-template-columns:1fr 1fr}
+.ds-saas table{table-layout:fixed}
+.ds-saas td,.ds-saas th{white-space:normal;overflow-wrap:anywhere}
+.ds-realestate .e-list{min-width:0}
+.ds-realestate .e-map{min-width:0}
+.ds-realestate .e-row{min-width:0}
+.ds-realestate .e-row>div{min-width:0}
+.ds-realestate .e-row b{white-space:normal}
+.ds-realestate .e-row em{flex:none;font-size:12.5px}
+.ds-travel .t-fields span{font-size:11px;padding:8px 9px}
+.ds-law .l-hero h4{flex:1}
