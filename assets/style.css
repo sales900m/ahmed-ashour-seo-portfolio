@@ -475,3 +475,9 @@ footer a{color:#fff}
 .kpi-strip>div{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 6px 20px #0b1f4a0a}
 .kpi-strip>div b{color:#0b57d0}.kpi-strip>div span{color:var(--mut)}
 .ui-dark .glogo,.ui-dark .ui-date,.ui-dark .ui-head{color:#334155!important}
+
+/* rows tile squeeze fix */
+.site-shot.rows .ss-item{min-width:0;overflow:hidden}
+.site-shot.rows .ss-item b,.site-shot.rows .ss-item span,.site-shot.rows .ss-item em{white-space:normal;overflow-wrap:anywhere;line-height:1.45}
+.site-shot.rows .ss-thumb{width:40px;height:40px}
+.shotframe .ui,.shotframe .sf-body{background:#fff!important;color:#0b1f4a!important}
