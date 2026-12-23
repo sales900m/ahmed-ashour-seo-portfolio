@@ -471,3 +471,7 @@ footer a{color:#fff}
 .kpi-strip .metric,.metric{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 6px 20px #0b1f4a0a}
 .metric b,.metric .num{color:#0b57d0}
 @media(max-width:700px){.ss-side,.ss-map{display:none}}
+
+.kpi-strip>div{background:#fff!important;border:1px solid var(--line)!important;box-shadow:0 6px 20px #0b1f4a0a}
+.kpi-strip>div b{color:#0b57d0}.kpi-strip>div span{color:var(--mut)}
+.ui-dark .glogo,.ui-dark .ui-date,.ui-dark .ui-head{color:#334155!important}
